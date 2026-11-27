@@ -14,6 +14,7 @@ description: 사용자가 $commit 으로 호출하면 변경 내용을 읽고 Co
 
 ## 커밋 메시지 규칙
 
+- 커밋 메시지는 한글로 작성한다.
 - 형식: type(scope): 제목 (scope는 생략 가능)
 - type: feat, fix, docs, style, refactor, test, chore
 - 제목은 50자 이내로 쓰고 마침표를 붙이지 않는다.
